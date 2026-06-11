@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Nyx Daily Rewards</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main id="app" class="app is-hidden">
+            <section class="reward-drawer">
+                <button id="closeBtn" class="drawer-close" title="Close">X</button>
+
+                <section class="drawer-head">
+                    <p id="serverLabel" class="server-label">NYX DEVELOPMENT</p>
+                    <div class="title-row">
+                        <h1 id="title">Daily Rewards</h1>
+                        <span id="statusPill" class="status-pill">Ready</span>
+                    </div>
+                </section>
+
+                <section id="rewardStack" class="reward-stack"></section>
+            </section>
+        </main>
+
+        <aside id="rewardToast" class="reward-toast is-hidden">
+            <div class="toast-mark">02</div>
+            <div>
+                <h2 id="toastTitle">1 Hour Gift Ready</h2>
+                <p id="toastMessage">Open daily rewards to collect your gift.</p>
+            </div>
+        </aside>
+
+        <script src="script.js"></script>
+    </body>
+</html>
